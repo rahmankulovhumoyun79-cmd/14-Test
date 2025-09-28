@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 136px 70px ;
+}
+
+.menu_list{
+    display: flex;
+    gap: 50px;
+}
+
+.list_item > a{
+color: black;
+font-family: Rubik;
+font-weight: 400;
+font-size: 18px;
+}
+
+
+
+.super_fast{
+    padding: 40px 70px;
+}
+
+
+.group_fast{
+    padding: 40px 50px;
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+

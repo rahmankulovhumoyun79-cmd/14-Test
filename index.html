@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EFood - Delivery Service</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+    }
+    header h2 {
+      color: #ff4500;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    .btn {
+      background: #ff4500;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 10%;
+    }
+    .hero-text h1 {
+      font-size: 40px;
+      font-weight: 700;
+    }
+    .hero-text h1 span {
+      color: #ff4500;
+    }
+    .hero-text p {
+      margin: 20px 0;
+      color: #666;
+    }
+    .section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 10%;
+    }
+    .section-text h2 {
+      font-size: 28px;
+    }
+    .section-text h2 span {
+      color: #ff4500;
+    }
+    .food-section {
+      padding: 50px 10%;
+      text-align: center;
+    }
+    .food-section h2 span {
+      color: #ff4500;
+    }
+    .food-cards {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .food-card {
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+    .food-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .food-card h3 {
+      padding: 15px;
+    }
+    .food-card:hover {
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>EFood</h2>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Top offers</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="btn">Sign Up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Super Fast <span>Food Delivery</span> Service</h1>
+      <p>We Provide Super Fast Delivery Services. Let’s Use Our Service Right Now And Get Discounts Up To 50%.</p>
+      <a href="#" class="btn">Explore Food</a>
+    </div>
+    <div class="hero-img">
+      <img src="imgs/Group 36208 1.png" alt="Delivery Guy" width="350">
+    </div>
+  </section>
+
+  <!-- Stay Home Section -->
+  <section class="section">
+    <div class="section-img">
+      <img src="imgs/food delivery 4.png" alt="Chef" width="300">
+    </div>
+    <div class="section-text">
+      <h2>Stay At Home, We Will Provide <span>Good Food</span></h2>
+      <p>We provide tasty food and superfast delivery at your home. Let’s use our services right now and get discounts up to 50%.</p>
+      <a href="#" class="btn">See more</a>
+    </div>
+  </section>
+
+  <!-- Food Section -->
+  <section class="food-section">
+    <h2>Top Food <span>Restaurant</span></h2>
+    <div class="food-cards">
+      <div class="food-card">
+        <img src="imgs/Rectangle 53.png" alt="Blaze Pizza">
+        <h3>Blaze Pizza</h3>
+      </div>
+      <div class="food-card">
+        <img src="imgs/Rectangle 53 (1).png" alt="Pizza Ranch">
+        <h3>Pizza Ranch</h3>
+      </div>
+      <div class="food-card">
+        <img src="https://i.ibb.co/gFhz2cD/pi
